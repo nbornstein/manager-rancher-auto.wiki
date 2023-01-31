@@ -5,5 +5,5 @@
 4. Finish documentation (https://github.com/nbornstein/manager-rancher-auto/tree/hackweek-2023)
 
 # DONE
-2. In salt pillar init.sls, need to have a variable for k3s master node and token (https://github.com/nbornstein/manager-rancher-auto/blob/hackweek-2023/salt/pillar/k3s/init.sls). Probably something similar for rke2?
+1. In salt pillar init.sls, need to have a variable for k3s master node and token (https://github.com/nbornstein/manager-rancher-auto/blob/hackweek-2023/salt/pillar/k3s/init.sls). Probably something similar for rke2?
  - can we use jinja?
